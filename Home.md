@@ -56,7 +56,7 @@ _Phrases noted in italics and bold are described in final bullet. Order is respe
 * abl. agent, subst. adj., pass. periphr.
 16. Since the people of all nations are seeking peace, all leaders must conquer the passion for power.
 * **Populō omnium gentium pācem petītō**, omnia capita cupiditātem imperiī _vincenda sunt_.
-*abl. absolute, pass. periphr.
+* abl. absolute, pass. periphr.
 17. The leader, having been driven out by both the free men and the slaves, could not regain his command.
 * Dux, **_ab līberōs_ servīsque expulsus**, imperium suum recipere nōn poterat.
 * perf. participial phrase (not abl. absolute, participle modifies subj. of main clause), abl. agent, subst. adj.
