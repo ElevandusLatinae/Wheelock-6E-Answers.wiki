@@ -52,6 +52,11 @@ _Phrases noted in italics and bold are described in final bullet. Order is respe
 * **Perīculō communī āversō**, duo _ex fīliīs_ nostrīs et omnēs fīliae nostrae **ab Āsiā** revēnērunt.
 * abl. absolute, abl. cardinal numeral, abl. place from which
 15. Our hopes must not be destroyed by those three evil men.
-*
+* Spēs nostrae **ab illīs tribus _malīs_** nōn **tollendae sunt**.
+* abl. agent, subst. adj., pass. periphr.
 16. Since the people of all nations are seeking peace, all leaders must conquer the passion for power.
+* **Populō omnium gentium pācem petītō**, omnia capita cupiditātem imperiī _vincenda sunt_.
+*abl. absolute, pass. periphr.
 17. The leader, having been driven out by both the free men and the slaves, could not regain his command.
+* Dux, **ab līberōs servīsque expulsus**, imperium suum recipere nōn poterat.
+* perf. participial phrase (not abl. absolute, participle modifies subj. of main clause)
