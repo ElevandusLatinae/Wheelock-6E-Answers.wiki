@@ -1,12 +1,17 @@
 ## Chapter 24: Ablative Absolute; Passive Periphrastic; Dative of Agent
-_Phrases noted in bold are described in final bullet. Order is respective with appearance in sentence._
+_Phrases noted in italics and bold are described in final bullet. Order is respective with appearance in sentence._
 1. **Igne vīsō**, omnēs virī et uxōrēs territae sunt et ultrā urbem ad lītus īnsulae nāvigāvērunt, ubi perfugium inventum est.
 * (lit.) The fire having been seen, all men and wives have been frightened and beyond the city to the shore of the island they have sailed, where refuge has been found.
 * (idiom.) When they had seen the fire, every man and his wife were frightened, and beyond the city they sailed to the island's shore, where refuge was found.
 * abl. absolute
-2. **Populō metū oppressō**, iste imperātor nōbīs ex urbe pellendus est.
-* (lit.) The people having been overwhelmed by fear, that emperor (of yours)
-3. Ōrātor, signō ā sacerdōte datō, eō diē revēnit et nunc tōtus populus Latīnus gaudet.
+2. **Populō metū oppressō**, _iste imperātor_ **nōbīs** _ex urbe_ **pellendus est**.
+* (lit.) The nation having been overwhelmed with anxiety, that emperor (of yours) is to be driven out from the city by us.
+* (idiom.) Since the nation is overwhelmed with anxiety, that awful emperor of yours ought to be driven out of the city by us.
+* abl. absolute, contemptuous force, dat. agent, abl. place from which, passive periphrastic
+3. Ōrātor, **signō _ā sacerdōte_ datō**, _eō diē_ revēnit et nunc tōtus populus Latīnus gaudet.
+* (lit.) The orator, a sign having been given by a priest, within that day has returned and now the entire Latin nation rejoices.
+* (idiom.) After the priest had given a sign, the orator returned within that (very) day and the entire Latin nation rejoices now.
+* abl. absolute, abl. agent, abl. time
 4. Gēns Rōmāna versūs illīus scrīptōris magnā laude quondam recēpit.
 5. Laudēs atque dōna huius modī ab ōrātōribus dēsīderābantur.
 6. Imperiō acceptō, dux magnanimus fidem suam reī pūblicae ostendit.
