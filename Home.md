@@ -5,28 +5,37 @@ _Phrases noted in italics and bold are described in final bullet. Order is respe
 * (idiom.) When they had seen the fire, every man and his wife were frightened, and beyond the city they sailed to the island's shore, where refuge was found.
 * abl. absolute
 2. **Populō metū oppressō**, _iste imperātor_ **nōbīs** _ex urbe_ **pellendus est**.
-* (lit.) The nation having been overwhelmed with anxiety, that emperor (of yours) is to be driven out from the city by us.
+* (lit.) The nation having been overwhelmed with anxiety, that (awful) emperor (of yours) is to be driven out from the city by us.
 * (idiom.) Since the nation is overwhelmed with anxiety, that awful emperor of yours ought to be driven out of the city by us.
-* abl. absolute, contemptuous force, dat. agent, abl. place from which, passive periphrastic
+* abl. absolute, contemptuous force, dat. agent, abl. place from which, pass. periphr.
 3. Ōrātor, **signō _ā sacerdōte_ datō**, _eō diē_ revēnit et nunc tōtus populus Latīnus gaudet.
 * (lit.) The orator, a sign having been given by the priest, within that day has come back and now the entire Latin nation rejoices.
 * (idiom.) After the priest had given a sign, the orator returned within that very day and the entire Latin nation rejoices now.
 * abl. absolute, abl. agent, abl. time
 4. Gēns Rōmāna versūs illīus scrīptōris **magnā laude** quondam recēpit.
 * (lit.) The Roman people have formerly received the lines of verse of that author with large praise.
-* (idiom.) The Roman race once received that writer's lines of verse with great glory.
+* (idiom.) The Roman race once regained with great glory that writer's lines of verse.
 * abl. manner: when adj. is used
 5. Laudēs atque dōna huius modī **ab ōrātōribus** dēsīderābantur.
-* (lit. and idiom.) Glories and (also) gifts of this manner used to be longed for by orators. 
+* (lit. and idiom.) Glories and (also) gifts of this manner (here) used to be longed for by orators. 
 * abl. agent
 6. **Imperiō acceptō**, dux magnanimus fidem suam _reī pūblicae_ **ostendit**.
 * (lit.1) Supreme power having been taken (to one's self), the brave general has displayed his protection of the republic.
 * (lit.2) Command having been accepted, the great-hearted leader displays his faith for the commonwealth.
 * (idiom.1) When Julius Caesar had taken supreme power, the brave general displayed his protection of Rome.
 * abl. absolute, either sg. gen. or dat., either pres. or perf. tense
-7. Aliquis eōs quīnque equōs ex igne ēripī posteā iusserat.
-8. Cernisne omnia quae tibi scienda sunt?
-9. Ille, ab arce urbis reveniēns, ab istīs hominibus premī coepit.
+7. Aliquis **eōs** quīnque equōs ex igne _ēripī_ posteā iusserat.
+* (lit. and idiom.) Someone had afterwards ordered these five horses to be rescued from the fire.
+* weak demonstr., pass. inf.
+8. Cernisne **omnia** quae _tibi_ **scienda sunt**?
+* (lit.) Do you discern all (things) which are about to be known by you?
+* (idiom.) Do you discern all which must be known by you?
+* subst. adj., dat. agent, pass. periphr.
+9. **Ille**, _ab arce urbis_ reveniēns, **ab _istīs_ hominibus** premī coepit.
+* (lit.) That (famous) (man), returning from the citadel of the city, began to be pursued by those (awful) men (near you). 
+* (idiom.) When that famous man returned from the city's citadel, he began to be pursued by those awful men near you.
+* demonstr. as pron., may mean famous; abl. place from which; abl. agent; contemptuous force
+
 10. Cupiō tangere manum illīus mīlitis quī metū caruit atque gravia scelera contrā rem pūblicam oppressit.
 11. Iste dux prōtinus expulsus est, ut imperium excipiēbat.
 12. Illae servae, autem, perfugium sōlāciumque ab amīcīs quaerēbant.
