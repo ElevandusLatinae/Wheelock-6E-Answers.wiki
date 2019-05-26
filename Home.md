@@ -58,5 +58,5 @@ _Phrases noted in italics and bold are described in final bullet. Order is respe
 * **Populō omnium gentium pācem petītō**, omnia capita cupiditātem imperiī _vincenda sunt_.
 *abl. absolute, pass. periphr.
 17. The leader, having been driven out by both the free men and the slaves, could not regain his command.
-* Dux, **ab līberōs servīsque expulsus**, imperium suum recipere nōn poterat.
-* perf. participial phrase (not abl. absolute, participle modifies subj. of main clause)
+* Dux, **_ab līberōs_ servīsque expulsus**, imperium suum recipere nōn poterat.
+* perf. participial phrase (not abl. absolute, participle modifies subj. of main clause), abl. agent
