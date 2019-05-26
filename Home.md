@@ -13,8 +13,8 @@ _Phrases noted in italics and bold are described in final bullet. Order is respe
 * (idiom.) After the priest had given a sign, the orator returned within that very day and the entire Latin nation rejoices now.
 * abl. absolute, abl. agent, abl. time
 4. Gēns Rōmāna versūs illīus scrīptōris **magnā laude** quondam recēpit.
-* (lit.) The Roman people have formerly received the lines of verse of that author with large praise.
-* (idiom.) The Roman race once regained with great glory that writer's lines of verse.
+* (lit.) The Roman people have formerly received the lines of verse of that writer with large praise.
+* (idiom.) The Roman race once regained with great glory that author's lines of verse.
 * abl. manner: when adj. is used
 5. Laudēs atque dōna huius modī **ab ōrātōribus** dēsīderābantur.
 * (lit. and idiom.) Glories and (also) gifts of this manner (here) used to be longed for by orators. 
