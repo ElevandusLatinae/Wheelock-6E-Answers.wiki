@@ -27,20 +27,31 @@ _Phrases noted in italics and bold are described in final bullet. Order is respe
 7. Aliquis **eōs** quīnque equōs ex igne _ēripī_ posteā iusserat.
 * (lit. and idiom.) Someone had afterwards ordered these five horses to be rescued from the fire.
 * weak demonstr., pass. inf.
-8. Cernisne **omnia** quae _tibi_ **scienda sunt**?
+8. Cernisne _omnia_ **quae _tibi_ scienda sunt**?
 * (lit.) Do you discern all (things) which are about to be known by you?
 * (idiom.) Do you discern all which must be known by you?
-* subst. adj., dat. agent, pass. periphr.
+* subst. adj., rel. pron. clause, dat. agent, pass. periphr.
 9. **Ille**, _ab arce urbis_ reveniēns, **ab _istīs_ hominibus** premī coepit.
 * (lit.) That (famous) (man), returning from the citadel of the city, began to be pursued by those (awful) men (near you). 
 * (idiom.) When that famous man returned from the city's citadel, he began to be pursued by those awful men near you.
-* demonstr. as pron., may mean famous; abl. place from which; abl. agent; contemptuous force
-
-10. Cupiō tangere manum illīus mīlitis quī metū caruit atque gravia scelera contrā rem pūblicam oppressit.
-11. Iste dux prōtinus expulsus est, ut imperium excipiēbat.
-12. Illae servae, autem, perfugium sōlāciumque ab amīcīs quaerēbant.
-13. Cornū audītō, ille mīles, incertus cōnsiliī, cōpiās ad medium īnsulam vertit.
+* demonstr. as pron., may mean famous; abl. place from which; abl. agent; may have contemptuous force
+10. Cupiō tangere manum illīus mīlitis **quī _metū_ caruit** atque gravia scelera contrā rem pūblicam oppressit.
+* (lit. and idiom.) I wish to touch the hand of that soldier (over there) who has been free from fear and has (even) checked the grievous crimes against the republic.
+* rel. pron. clause, abl. separation: idea of being free
+11. **Iste** dux prōtinus expulsus est, ut imperium excipiēbat.
+* (lit.) That (infamous) leader has been immediately expelled, just as he tried to take supreme power.
+* may mean infamous
+12. Illae servae, autem, perfugium sōlāciumque **ab amīcīs** quaerēbant.
+* (lit. and idiom.) Those slaves (of hers), however, kept looking for refuge and relief from their friends.
+* abl. of separation (not abl. of place from which, no verb of active motion)
+13. **Cornū audītō**, ille mīles, incertus cōnsiliī, cōpiās ad medium īnsulam _vertit_.
+* (lit.) The horn having been heard, that soldier (over there), doubtful of the plan, has turned his troops toward the middle of the island.
+* (idiom.) Although he did hear the horn, that soldier over there, doubtful of the plan, is turning his troops toward the middle of the island.
+* abl. absolute, either pres. or perf. tense
 14. When the common danger had been averted, two of our sons and all our daughters came back from Asia.
+* **Perīculō communī āversō**, duo _ex fīliīs_ nostrīs et omnēs fīliae nostrae **ab Āsiā** revēnērunt.
+* abl. absolute, abl. cardinal numeral, abl. place from which
 15. Our hopes must not be destroyed by those three evil men.
+*
 16. Since the people of all nations are seeking peace, all leaders must conquer the passion for power.
 17. The leader, having been driven out by both the free men and the slaves, could not regain his command.
